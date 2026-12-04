@@ -8,7 +8,9 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-frederico-423a3b387/)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fredpedro&show_icons=true&theme=github_dark&hide_border=true)
+<div align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=fredpedro&show_icons=true&theme=github_dark" alt="GitHub Stats" />
+</div>
 
 </div>
 
